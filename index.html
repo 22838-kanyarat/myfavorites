@@ -3,25 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>สวรรค์ของคนรักอาหารไทย (Thai Food Lovers)</title>
+    <title>สวรรค์ของคนรักอาหารไทย (Thai Favorite Food)</title>
     <style>
-        /* สไตล์พื้นฐานและการจัดหน้า */
+        /* จัดสไตล์พื้นฐานของเว็บไซต์ */
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Sarabun', Arial, sans-serif;
+            font-family: 'Sarabun', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         body {
-            background-color: #f9f9f9;
+            background-color: #fff9f5;
             color: #333;
             line-height: 1.6;
         }
 
-        /* 1. Header */
+        /* 1. ส่วนหัวเว็บไซต์ (Header) */
         header {
-            background-color: #d9534f;
+            background-color: #ff6b4a;
             color: white;
             padding: 1rem 2rem;
             display: flex;
@@ -30,7 +30,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
         }
 
         header h1 {
@@ -40,84 +40,91 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin-left: 1.5rem;
+            margin-left: 1.2rem;
             font-weight: bold;
-            transition: color 0.3s;
+            transition: color 0.2s;
         }
 
         nav a:hover {
-            color: #ffeb3b;
+            color: #ffe169;
         }
 
-        /* Container หลัก */
+        /* กรอบเนื้อหาหลัก */
         .container {
             max-width: 900px;
             margin: 2rem auto;
             background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
-        /* 2. Content */
+        /* 2. ส่วนเนื้อหา (Content) */
         .content section {
             margin-bottom: 2rem;
         }
 
         .content h2 {
-            color: #d9534f;
-            border-bottom: 2px solid #d9534f;
+            color: #ff6b4a;
+            border-bottom: 3px solid #ff6b4a;
             padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
+            margin-bottom: 1.2rem;
         }
 
         .content p {
-            margin-bottom: 1rem;
-            text-indent: 2em;
+            margin-bottom: 1.2rem;
+            text-indent: 2.5em;
+            text-align: justify;
         }
 
         .gallery {
             display: flex;
             gap: 15px;
-            margin: 1.5rem 0;
+            margin: 1.8rem 0;
             justify-content: space-between;
         }
 
         .gallery img {
             width: 32%;
-            height: 180px;
+            height: 190px;
             object-fit: cover;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
         }
 
         .food-list {
-            background-color: #fff8f6;
+            background-color: #fff3ed;
             padding: 1.5rem 2.5rem;
-            border-left: 4px solid #d9534f;
+            border-left: 5px solid #ff6b4a;
             margin: 1.5rem 0;
-            border-radius: 0 8px 8px 0;
+            border-radius: 0 10px 10px 0;
         }
 
         .food-list li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.6rem;
         }
 
-        /* 3. Comment Section */
+        /* 3. ระบบแสดงความคิดเห็น (Comment Section) */
         .comment-section {
-            background: #f1f1f1;
-            padding: 1.5rem;
-            border-radius: 8px;
+            background: #f8f9fa;
+            padding: 1.8rem;
+            border-radius: 10px;
             margin-top: 3rem;
+            border: 1px solid #eee;
         }
 
         .comment-form input, 
         .comment-form textarea {
             width: 100%;
-            padding: 10px;
-            margin-bottom: 10px;
+            padding: 12px;
+            margin-bottom: 12px;
             border: 1px solid #ccc;
-            border-radius: 4px;
+            border-radius: 6px;
             font-size: 1rem;
         }
 
@@ -125,11 +132,12 @@
             background-color: #28a745;
             color: white;
             border: none;
-            padding: 10px 20px;
+            padding: 12px 24px;
             font-size: 1rem;
-            border-radius: 4px;
+            border-radius: 6px;
             cursor: pointer;
-            transition: background 0.3s;
+            font-weight: bold;
+            transition: background 0.2s;
         }
 
         .comment-form button:hover {
@@ -142,36 +150,46 @@
 
         .comment-item {
             background: white;
-            padding: 10px 15px;
-            border-radius: 5px;
-            margin-bottom: 10px;
-            border-left: 3px solid #28a745;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            border-left: 4px solid #28a745;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
         }
 
         .comment-item strong {
-            color: #333;
+            color: #28a745;
             display: block;
-            margin-bottom: 3px;
+            margin-bottom: 4px;
         }
 
-        /* 4. Footer */
+        .comment-item p {
+            color: #444;
+            margin: 0;
+            text-indent: 0;
+        }
+
+        /* 4. ส่วนท้ายเว็บไซต์ (Footer) */
         footer {
-            background-color: #333;
+            background-color: #2b2b2b;
             color: white;
             text-align: center;
-            padding: 1.5rem;
+            padding: 1.8rem;
             margin-top: 3rem;
         }
 
-        /* Responsive สำหรับมือถือ */
-        @media (max-width: 600px) {
+        footer p {
+            margin: 0.3rem 0;
+        }
+
+        /* รองรับการแสดงผลบนสมาร์ตโฟน */
+        @media (max-width: 650px) {
             .gallery {
                 flex-direction: column;
             }
             .gallery img {
                 width: 100%;
-                height: auto;
+                height: 200px;
             }
             header {
                 flex-direction: column;
@@ -181,7 +199,7 @@
                 margin-top: 10px;
             }
             nav a {
-                margin: 0 10px;
+                margin: 0 8px;
             }
         }
     </style>
@@ -202,37 +220,37 @@
         <!-- 2. ส่วนเนื้อหา (Content) -->
         <main class="content">
             <section id="about">
-                <h2>เสน่ห์ของอาหารไทยที่คุณไม่ควรพลาด</h2>
+                <h2>เสน่ห์และเอกลักษณ์ของอาหารไทย</h2>
                 
-                <p>อาหารไทยเป็นหนึ่งในเอกลักษณ์ทางวัฒนธรรมที่มีชื่อเสียงโด่งดังไปทั่วโลก ด้วยรสชาติที่กลมกล่อม มีการผสมผสานของรสเปรี้ยว หวาน เค็ม และเผ็ดอย่างลงตัว อีกทั้งยังใช้วัตถุดิบธรรมชาติและสมุนไพรสดหลากหลายชนิดที่มีประโยชน์ต่อสุขภาพ ทำให้ทุกจานมีเสน่ห์และกลิ่นหอมเฉพาะตัวที่ยากจะลืมเลือน</p>
+                <p>อาหารไทยเป็นหนึ่งในเอกลักษณ์ทางวัฒนธรรมที่มีชื่อเสียงโด่งดังไปทั่วโลก ด้วยรสชาติที่กลมกล่อม มีการผสมผสานของรสเปรี้ยว หวาน เค็ม และเผ็ดอย่างลงตัว อีกทั้งยังใช้วัตถุดิบธรรมชาติและสมุนไพรสดหลากหลายชนิดที่มีประโยชน์ต่อสุขภาพ ทำให้ทุกจานมีเสน่ห์และกลิ่นหอมเฉพาะตัวที่ยากจะหาชาติใดเหมือน</p>
                 
-                <!-- รูปภาพ 3 รูป -->
+                <!-- รูปภาพอย่างน้อย 3 รูป -->
                 <div class="gallery">
                     <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=500&q=80" alt="ต้มยำกุ้ง">
                     <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=500&q=80" alt="ผัดไทย">
                     <img src="https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=500&q=80" alt="แกงเขียวหวาน">
                 </div>
 
-                <p>ไม่ว่าจะเป็นเมนูประเภทต้ม ผัด แกง หรือทอด อาหารไทยล้วนพิถีพิถันในทุกขั้นตอนการปรุง ตั้งแต่การเลือกสรรวัตถุดิบไปจนถึงการจัดแต่งจาน เมนูอย่างต้มยำกุ้งหรือผัดไทยไม่ได้เป็นเพียงแค่รสชาติที่อร่อยถูกปากคนไทยเท่านั้น แต่ยังครองใจนักท่องเที่ยวชาวต่างชาติจนกลายเป็นสัญลักษณ์ของประเทศไทยไปแล้ว</p>
+                <p>ไม่ว่าจะเป็นเมนูประเภทต้ม ผัด แกง หรือทอด อาหารไทยล้วนพิถีพิถันในทุกขั้นตอนการปรุง ตั้งแต่การเลือกสรรวัตถุดิบไปจนถึงการจัดแต่งจาน เมนูยอดนิยมอย่างต้มยำกุ้งหรือผัดไทยไม่ได้เป็นเพียงแค่รสชาติที่อร่อยถูกปากคนไทยเท่านั้น แต่ยังครองใจนักท่องเที่ยวชาวต่างชาติจนกลายเป็นสัญลักษณ์ประจำชาติไทยไปแล้ว</p>
                 
-                <p>นอกจากนี้ เอกลักษณ์อีกอย่างของอาหารไทยคือความหลากหลายในแต่ละภูมิภาค ทั้งภาคเหนือ ภาคอีสาน ภาคกลาง และภาคใต้ ซึ่งแต่ละภาคจะมีวัตถุดิบและสไตล์การปรุงที่สะท้อนถึงวิถีชีวิตและวัฒนธรรมท้องถิ่นอย่างชัดเจน ทำให้ผู้ที่ได้ลิ้มลองสามารถค้นพบรสชาติใหม่ๆ ได้เสมอไม่มีวันเบื่อ</p>
+                <p>นอกจากนี้ เอกลักษณ์อีกอย่างของอาหารไทยคือความหลากหลายตามภูมิภาค ทั้งภาคเหนือ ภาคอีสาน ภาคกลาง และภาคใต้ ซึ่งแต่ละท้องถิ่นจะใช้วัตถุดิบตามธรรมชาติและมีสไตล์การปรุงที่สะท้อนถึงวิถีชีวิตและวัฒนธรรมพื้นบ้านอย่างชัดเจน ทำให้การรับประทานอาหารไทยมีความน่าตื่นเต้นและแปลกใหม่เสมอ</p>
             </section>
 
             <section id="menu">
-                <h2>เมนูยอดนิยมตลอดกาล</h2>
+                <h2>เมนูอาหารไทยยอดนิยมที่ไม่ควรพลาด</h2>
                 <!-- รายการแบบ Bullet -->
                 <ul class="food-list">
-                    <li><strong>ต้มยำกุ้ง:</strong> ซุปต้มยำรสเผ็ดเปรี้ยว ครบเครื่องสมุนไพร ตะไคร้ ใบมะกรูด และกุ้งตัวโต</li>
-                    <li><strong>ผัดไทยกุ้งสด:</strong> เส้นจันทน์เหนียวนุ่มผัดซอสซอสซอมขามเปียกครบรส พร้อมเครื่องเคียงแสนอร่อย</li>
-                    <li><strong>แกงเขียวหวานไก่:</strong> แกงกะทิเข้มข้น หอมกลิ่นพริกแกงเขียวหวาน ทานคู่กับข้าวสวยหรือขนมจีน</li>
-                    <li><strong>ส้มตำไทย:</strong> มะละกอดินกรอบๆ คลุกเคล้ารสชาติเปรี้ยว หวาน เค็ม เผ็ด และถั่วลิสงคั่วใหม่</li>
+                    <li><strong>ต้มยำกุ้ง:</strong> ซุปต้มยำรสเผ็ดเปรี้ยว ครบเครื่องสมุนไพร ตะไคร้ ใบมะกรูด และกุ้งสดตัวโต</li>
+                    <li><strong>ผัดไทยกุ้งสด:</strong> เส้นจันทน์เหนียวนุ่มผัดซอสรสกลมกล่อม เสิร์ฟพร้อมถั่วงอกสดและถั่วลิสงบด</li>
+                    <li><strong>แกงเขียวหวานไก่:</strong> แกงกะทิเข้มข้น หอมกลิ่นพริกแกงเขียวหวาน ทานคู่กับข้าวสวยร้อนๆ หรือขนมจีน</li>
+                    <li><strong>ส้มตำไทย:</strong> มะละกอดินกรอบๆ คลุกเคล้ารสชาติเปรี้ยว หวาน เค็ม เผ็ด แซ่บถึงใจ</li>
                 </ul>
             </section>
         </main>
 
         <!-- 3. ระบบแสดงความคิดเห็น (Comment Section) -->
         <section id="comments" class="comment-section">
-            <h2>แสดงความคิดเห็น</h2>
+            <h2>ระบบแสดงความคิดเห็น</h2>
             
             <form id="commentForm" class="comment-form">
                 <div>
@@ -245,28 +263,28 @@
             </form>
 
             <div class="comments-display" id="commentsList">
-                <!-- ความคิดเห็นจะมาแสดงบริเวณนี้ -->
+                <!-- ความคิดเห็นที่ถูกเพิ่มจะมาแสดงตรงนี้ -->
             </div>
         </section>
     </div>
 
     <!-- 4. ส่วนท้ายเว็บไซต์ (Footer) -->
     <footer>
-        <p>จัดทำโดย: นายสมชาย สายชล</p>
-        <p>ชั้นมัธยมศึกษาปีที่ 5/1</p>
-        <p>ปีการศึกษา 2026</p>
+        <p><strong>ผู้จัดทำ:</strong> ด.ญ.กันยารัตน์ หล่อธาน</p>
+        <p><strong>ชั้นเรียน:</strong> ม.3/2</p>
+        <p><strong>ปีการศึกษา:</strong> 2569</p>
     </footer>
 
-    <!-- JavaScript สำหรับระบบความคิดเห็น -->
+    <!-- JavaScript เพิ่มการทำงานระบบความคิดเห็น -->
     <script>
         const commentForm = document.getElementById('commentForm');
         const commentsList = document.getElementById('commentsList');
 
         commentForm.addEventListener('submit', function(event) {
-            // ป้องกันไม่ให้หน้าเว็บ รีเฟรช เมื่อกดส่ง
+            // ป้องกันไม่ให้หน้าเว็บรีเฟรชเมื่อกดส่ง
             event.preventDefault();
 
-            // ดึงข้อมูลจากช่องกรอก
+            // รับค่าจากช่องกรอก
             const nameInput = document.getElementById('username');
             const commentInput = document.getElementById('commentText');
 
@@ -274,26 +292,26 @@
             const commentValue = commentInput.value.trim();
 
             if (nameValue && commentValue) {
-                // สร้าง Element สำหรับความคิดเห็นใหม่
+                // สร้างกล่องข้อความความคิดเห็นใหม่
                 const newComment = document.createElement('div');
                 newComment.classList.add('comment-item');
                 
-                // ใส่ข้อมูล ชื่อ และ ข้อความ
+                // ใส่ชื่อและข้อความ
                 newComment.innerHTML = `
                     <strong>${escapeHTML(nameValue)}</strong>
                     <p>${escapeHTML(commentValue)}</p>
                 `;
 
-                // นำความคิดเห็นใหม่ไปไว้ "บนสุด" ของรายการ (prepend)
+                // นำความคิดเห็นใหม่ไปวางไว้ "ด้านบนสุด" (prepend)
                 commentsList.prepend(newComment);
 
-                // ล้างค่าในช่องกรอก
+                // เคลียร์ช่องกรอกข้อความให้ว่าง
                 nameInput.value = '';
                 commentInput.value = '';
             }
         });
 
-        // ฟังก์ชันช่วยป้องกันการใส่โค้ดแปลกปลอม (Security Best Practice)
+        // ฟังก์ชันช่วยป้องกันการป้อนโค้ดอันตราย (XSS Clean)
         function escapeHTML(str) {
             return str.replace(/[&<>'"]/g, 
                 tag => ({
